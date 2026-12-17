@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="231" height="154" viewBox="0 0 231 154" font-family="JetBrains Mono, Cascadia Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="239" height="126" viewBox="0 0 239 126" font-family="JetBrains Mono, Cascadia Mono, Consolas, DejaVu Sans Mono, monospace" font-size="13" role="img">
 <title>Context bar at 5, 25, 50, 75 and 95 percent</title>
-<rect width="231" height="154" rx="6" fill="#1a1b26"/>
+<rect width="239" height="126" rx="6" fill="#1a1b26"/>
 <text x="22.0" y="35" fill="#ddf2fe" xml:space="preserve">█</text>
 <text x="29.8" y="35" fill="#bad2e8" xml:space="preserve">░</text>
 <text x="37.6" y="35" fill="#b6cde3" xml:space="preserve">░</text>
@@ -22,7 +22,7 @@
 <text x="162.4" y="35" fill="#788896" xml:space="preserve">░</text>
 <text x="170.2" y="35" fill="#73828f" xml:space="preserve">░</text>
 <text x="178.0" y="35" fill="#c8ccd4" xml:space="preserve"> </text>
-<text x="185.8" y="35" fill="#e3f4fe" xml:space="preserve">5%</text>
+<text x="185.8" y="35" fill="#e3f4fe" xml:space="preserve">  5%</text>
 <text x="22.0" y="57" fill="#ddf2fe" xml:space="preserve">█</text>
 <text x="29.8" y="57" fill="#d8f0fe" xml:space="preserve">█</text>
 <text x="37.6" y="57" fill="#d2edfe" xml:space="preserve">█</text>
@@ -44,7 +44,7 @@
 <text x="162.4" y="57" fill="#788896" xml:space="preserve">░</text>
 <text x="170.2" y="57" fill="#73828f" xml:space="preserve">░</text>
 <text x="178.0" y="57" fill="#c8ccd4" xml:space="preserve"> </text>
-<text x="185.8" y="57" fill="#d2ecfd" xml:space="preserve">25%</text>
+<text x="185.8" y="57" fill="#d2ecfd" xml:space="preserve"> 25%</text>
 <text x="22.0" y="79" fill="#ddf2fe" xml:space="preserve">█</text>
 <text x="29.8" y="79" fill="#d8f0fe" xml:space="preserve">█</text>
 <text x="37.6" y="79" fill="#d2edfe" xml:space="preserve">█</text>
@@ -66,7 +66,7 @@
 <text x="162.4" y="79" fill="#7c8c9b" xml:space="preserve">░</text>
 <text x="170.2" y="79" fill="#73828f" xml:space="preserve">░</text>
 <text x="178.0" y="79" fill="#c8ccd4" xml:space="preserve"> </text>
-<text x="185.8" y="79" fill="#cce9fd" xml:space="preserve">50%</text>
+<text x="185.8" y="79" fill="#cce9fd" xml:space="preserve"> 50%</text>
 <text x="22.0" y="101" fill="#ddf2fe" xml:space="preserve">█</text>
 <text x="29.8" y="101" fill="#d8f0fe" xml:space="preserve">█</text>
 <text x="37.6" y="101" fill="#d2edfe" xml:space="preserve">█</text>
@@ -88,7 +88,7 @@
 <text x="162.4" y="101" fill="#8597a7" xml:space="preserve">░</text>
 <text x="170.2" y="101" fill="#73828f" xml:space="preserve">░</text>
 <text x="178.0" y="101" fill="#c8ccd4" xml:space="preserve"> </text>
-<text x="185.8" y="101" fill="#d1eafc" xml:space="preserve">75%</text>
+<text x="185.8" y="101" fill="#d1eafc" xml:space="preserve"> 75%</text>
 <text x="22.0" y="123" fill="#ddf2fe" xml:space="preserve">█</text>
 <text x="29.8" y="123" fill="#d8f0fe" xml:space="preserve">█</text>
 <text x="37.6" y="123" fill="#d2edfe" xml:space="preserve">█</text>
@@ -110,5 +110,5 @@
 <text x="162.4" y="123" fill="#6fb8f5" xml:space="preserve">█</text>
 <text x="170.2" y="123" fill="#bad2e8" xml:space="preserve">░</text>
 <text x="178.0" y="123" fill="#c8ccd4" xml:space="preserve"> </text>
-<text x="185.8" y="123" fill="#c8e4fb" xml:space="preserve">95%</text>
+<text x="185.8" y="123" fill="#c8e4fb" xml:space="preserve"> 95%</text>
 </svg>

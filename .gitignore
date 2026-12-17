@@ -1,0 +1,4 @@
+# The README images are generated; tools/make-assets.mjs builds a throwaway git
+# repo under ~/.cache to give them real branch and diff values. Nothing to ignore
+# from that, but an older version put it here.
+.demo-repo/
